@@ -1,0 +1,12 @@
+image 1049 849
+blue blobs 45
+orange blobs 8
+black blobs 16
+iter 0 matched 62 of 69 median sep deg 0.1398
+iter 1 matched 55 of 69 median sep deg 0.0527
+iter 2 matched 55 of 69 median sep deg 0.012
+iter 3 matched 55 of 69 median sep deg 0.012
+blue n 45 matched<0.1deg 43 RA 209.66 221.28 Dec 45.67 53.86
+orange n 8 matched<0.1deg 8 RA 213.8 216.12 Dec 47.67 52.03
+black n 16 matched<0.1deg 3 RA 206.23 218.48 Dec 43.18 54.96
+BR blue centroid RA,Dec [216.046  49.974]

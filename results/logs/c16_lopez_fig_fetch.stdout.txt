@@ -1,0 +1,50 @@
+200 284818
+n figures 30
+0 [] | Table 1: Some of the very large LSSs reported in the literature. The columns are: the name of the LSS; the mean redshift; the reported size in Mpc (present epoch); and references. The lower part of the table lists some results, which, while not strictly instances of LSS, are of interest for the CP.
+1 ['/html/2201.06875/assets/The_GA_MgII_image.png'] | Figure 1: The tangent-plane distribution of Mg II absorbers centred in the redshift interval z=0.802±0.060z=0.802\pm 0.060. The grey contours, increasing by a factor of two, represent the density distribution of the absorbers which have been smoothed using a Gaussian kernel of σ=11\sigma=11 Mpc, and
+2 [] | (a) The on-sky spatial coordinates of the absorbers in the GA and its immediate field, with colour-coding according to the four equivalent width (EW) bins of the λ​2796\lambda 2796 Mg II line (Wr,2796W_{r,2796}). The four EW bins are divided: 0.0,0.3,0.6,1.0,10.00.0,0.3,0.6,1.0,10.0 Å, with the ligh
+3 [] | (b) The on-sky spatial coordinates of the absorbers in the GA and its immediate field, with colour-coding according to the four ii magnitude bins of the background quasars (probes). The ii bins are divided: 16.0,17.8,18.7,19.6,21.016.0,17.8,18.7,19.6,21.0, with the lightest shades of blue representi
+4 [] | (c) The on-sky spatial coordinates of the absorbers in the GA and its immediate field, with colour-coding according to the four signal-to-noise (S/N) bins of the λ​2796\lambda 2796 Mg II line. The four S/N bins are divided: 0,3,6,12,370,3,6,12,37, with the lightest shades of blue representing the sm
+5 [] | (d) The on-sky spatial coordinates of the absorbers in the GA and its immediate field, with colour-coding according to the four signal-to-noise (S/N) bins of the quasar continuum. The four S/N bins are divided: 0,8,16,24,470,8,16,24,47, with the lightest shades of blue representing the smallest valu
+6 ['/html/2201.06875/assets/qso_field_x3.png'] | Figure 3: The tangent-plane distribution of background probes (quasars) in the GA field with redshifts z>0.862z>0.862, represented by the dark blue points. The blue contours, increasing by a factor of two, represent the density distribution of the quasars using a Gaussian kernel with a smoothing sca
+7 ['/html/2201.06875/assets/qso_bigger_FOV.png'] | Figure 4: The tangent-plane distribution of background probes (quasars), in the same region of sky as the GA for redshifts z>0.862z>0.862, represented by the dark blue points. The field-of-view has here been increased by extending the western and southern boundaries. The blue contours, increasing by
+8 [] | Figure 5: The GA connected via the SLHC algorithm. There are 44 black points which indicate the principal agglomeration of the Giant Arc — the largest, and most significant agglomeration in the field —, which comprises the majority of the GA. There are 11 red points which indicate the secondary aggl
+9 [] | Table 2: Results from applying the SLHC / CHMS algorithm to three lower redshift slices in the same (larger) FOV as the GA (see Fig. 4). The columns are: the redshift interval of the Mg II absorbers; the redshift of the background probes (quasars); the number of structures found by the SLHC algorith
+10 [] | Figure 6: The four structures found via the SLHC / CHMS method using a reduced linkage scale of 8585 Mpc. The black dashed rectangle corresponds to Fig. 5 for comparison. The GA is still mostly detected in what appears to be two parts. The largest agglomeration, containing 2020 Mg II absorber member
+11 ['/html/2201.06875/assets/CE_MgII_GA.png'] | (a) Density distribution of the flat-fielded Mg II absorbers represented by the grey contours which have been smoothed using a Gaussian kernel of σ=11\sigma=11 Mpc and increase by a factor of two. Blue dots represent the background probes (quasars). 
+12 [] | (b) The median pp-value over 100 runs of 2000 simulations as a function of chosen qq (kk) value in the GA field; see the adjacent image. The blue, horizontal line is set to p=0.05p=0.05. The pp-value is at a minimum of 0.00720.0072 when qq is 4040.
+13 ['/html/2201.06875/assets/CE_MgII_GA_zoom1.png'] | (a) Density distribution of the flat-fielded Mg II absorbers represented by the grey contours which have been smoothed using a Gaussian kernel of σ=11\sigma=11 Mpc and increase by a factor of two. Blue dots represent the background probes (quasars). This is the first ‘zoom’ of the GA, where the GA f
+14 [] | (b) The median pp-value over 100 runs of 2000 simulations as a function of chosen qq (kk) value in the first ‘zoomed’ field containing the GA; see the adjacent image. The blue, horizontal line is set to p=0.05p=0.05. The pp-value is at a minimum of 0.01070.0107 when qq is 3636.
+15 ['/html/2201.06875/assets/CE_MgII_GA_zoom2.png'] | (a) Density distribution of the flat-fielded Mg II absorbers represented by the grey contours which have been smoothed using a Gaussian kernel of σ=11\sigma=11 Mpc and increase by a factor of two. Blue dots represent the background probes (quasars). This is the second ‘zoom’ of the GA, where the GA 
+16 [] | (b) The median pp-value over 100 runs of 2000 simulations as a function of chosen qq (kk) value in the second ‘zoomed’ field containing the GA; see the adjacent image. The blue, horizontal line is set to p=0.05p=0.05. The pp-value is at a minimum of 0.00270.0027 when qq is 4040.
+17 ['/html/2201.06875/assets/CE_MgII_zoom2_0_682.png'] | (a) Density distribution of the flat-fielded Mg II absorbers in the redshift interval z=0.682±0.060z=0.682\pm 0.060, on the same sky coordinates of the ‘zoomed’ GA field, represented by the grey contours which have been smoothed using a Gaussian kernel of σ=11\sigma=11 Mpc and increase by a factor o
+18 [] | (b) The median pp-value over 100 runs of 2000 simulations as a function of chosen qq (kk) value in the z=0.682±0.060z=0.682\pm 0.060 redshift interval on the same sky coordinates as the ‘zoomed’ GA field; see the adjacent image.
+19 ['/html/2201.06875/assets/CE_MgII_zoom2_0_562.png'] | (a) Density distribution of the flat-fielded Mg II absorbers in the redshift interval z=0.562±0.060z=0.562\pm 0.060, on the same sky coordinates of the ‘zoomed’ GA field, represented by the grey contours which have been smoothed using a Gaussian kernel of σ=11\sigma=11 Mpc and increase by a factor o
+>>  We paired the Z&M absorber catalogues on RA, Dec to the ‘cleaned’ quasar databases DR7QSO (Schneider et al.
+>>  When a particular absorber (RA, Dec, zz) appeared in both the Z&M DR7(QSO) and DR12(Q) catalogues, we removed the DR7(QSO) entry, thus giving preference to DR12(Q) parameters.
+>>  There are more strong Mg II absorbers on the LHS (lower RA) of the GA than the RHS.
+>>  There appear to be more bright quasars on the RHS (higher RA) of the GA than the LHS.
+>>  An asymmetry is apparent in the distribution of Mg II EWs within the GA: the EWs tend to be stronger on the LHS (lower RA), and in the centre of the GA, than on the RHS (higher RA).
+>>  2a, and note in particular those on the LHS of the GA (lower RA), the centre of the GA, and the group just above the tip of the RHS (higher RA) of the GA.
+>>  For example, the LHS (lower RA) of the GA appears concentrated in the small redshift slice located farthest away (z=0.
+>> 030), whereas the RHS (higher RA) of the GA appears spread diffusely through the larger redshift slice.
+>>  The axes are labelled RA and Dec where east is towards the right and north is towards the top.
+>>  The axes are labelled RA and Dec where east is towards the right and north is towards the top.
+>> , 2015, MNRAS, 452, 2236 Bordoloi et al.
+>> , 2020, MNRAS, 495, 4291 Churchill et al.
+>> , 1986, MNRAS, 218, 139 Clowes & Campusano (1991) Clowes R.
+>> , 1991, MNRAS, 249, 218 Clowes et al.
+>> , 2012, MNRAS, 419, 556 Clowes et al.
+>> , 2013, MNRAS, 429, 2910 Colin et al.
+>> , 2017, MNRAS, 468, 1029 Evans et al.
+>> , 2022, MNRAS, 511, 4159 Geller & Huchra (1989) Geller M.
+>> , 2020, MNRAS, 498, 2544 Hutsemékers (1998) Hutsemékers D.
+>> , 2021, MNRAS, 503, 4309 Lietzen et al.
+>> , 2021, MNRAS, 507, 1361 Marinello et al.
+>> , 2016, MNRAS, 461, 2267 Meliker et al.
+>> , 2013, MNRAS, 434, 398 Pâris et al.
+>> , 1976a, MNRAS, 175, 61 Webster (1976b) Webster A.
+>> , 1976b, MNRAS, 175, 71 Webster (1982) Webster A.
+>> , 1982, MNRAS, 199, 683 Whitbourn & Shanks (2016) Whitbourn J.
+>> , 2016, MNRAS, 459, 496 Williger et al.
+>> , 2010, MNRAS, 405, 2009 Zhu & Ménard (2013) Zhu G.

@@ -1,0 +1,40 @@
+{
+ "SZ_cluster|desi_lrg": {
+  "delta": 0.21447457553045024,
+  "null_mean": 0.005205520885627565,
+  "null_sd": 0.1752654717875093,
+  "z": 1.1940118753027356,
+  "n_null": 3780
+ },
+ "SZ_cluster|eboss_lrg": {
+  "delta": 0.08897501514022044,
+  "null_mean": 0.007433022393756423,
+  "null_sd": 0.2686186607121898,
+  "z": 0.3035604173227257,
+  "n_null": 1458
+ },
+ "arc_midpoint|desi_lrg": {
+  "delta": 0.11720430516161096,
+  "null_mean": 0.005205520885627565,
+  "null_sd": 0.1752654717875093,
+  "z": 0.6390236658351621,
+  "n_null": 3780
+ },
+ "arc_midpoint|eboss_lrg": {
+  "delta": 0.3546353495592074,
+  "null_mean": 0.007433022393756423,
+  "null_sd": 0.2686186607121898,
+  "z": 1.292547309427096,
+  "n_null": 1458
+ },
+ "shiftgrid_evaluable|desi_lrg": 18,
+ "shiftgrid_evaluable|eboss_lrg": 25,
+ "box_area|desi_lrg": {
+  "box_deg2": 274.9509784,
+  "covered_deg2": 227.5100744
+ },
+ "box_area|eboss_lrg": {
+  "box_deg2": 274.9509784,
+  "covered_deg2": 245.2488472
+ }
+}

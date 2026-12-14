@@ -1,0 +1,96 @@
+{
+ "BR": {
+  "GA_raw": {
+   "desi_lrg_cov": 0.0,
+   "desi_elg_cov": 0.0,
+   "eboss_lrg_cov": 0.9111111111111111,
+   "eboss_lrg_ncell": 462,
+   "eboss_lrg_main_d": 0.08023012625032622,
+   "eboss_lrg_nsl": 554,
+   "eboss_lrg_altside_d": 0.13808562174758632
+  },
+  "desi_lrg": {
+   "evaluable": false,
+   "cov": 0.0
+  },
+  "desi_elg": {
+   "evaluable": false,
+   "cov": 0.0
+  },
+  "eboss_lrg": {
+   "evaluable": true,
+   "cov": 0.9111111111111111,
+   "main": {
+    "obs": 0.08023012625032622,
+    "null_mean": 0.01596116075140048,
+    "null_sd": 0.129710646997289,
+    "z": 0.4954794921365938,
+    "n_null": 441,
+    "UB95": 0.2583195982949621,
+    "max_null": 0.5357104306653668
+   },
+   "altside": {
+    "obs": 0.13808562174758632,
+    "null_mean": 0.007104251787243762,
+    "null_sd": 0.13032858833234762,
+    "z": 1.0050087370418705,
+    "n_null": 441,
+    "UB95": 0.317986704924896,
+    "max_null": 0.3884479238725864
+   },
+   "area_deg2": 47.6471688,
+   "M_mean": 1.450777735882062e+18,
+   "UB95_delta_m": 0.11231286882389657,
+   "M_excess_UB95": 1.629410095427517e+17,
+   "claimed_pred_delta": 0.9512139357177067,
+   "exclusion_factor": 3.682314241723013
+  }
+ },
+ "BRall": {
+  "GA_raw": {
+   "desi_lrg_cov": 0.0,
+   "desi_elg_cov": 0.0,
+   "eboss_lrg_cov": 0.9285714285714286,
+   "eboss_lrg_ncell": 581,
+   "eboss_lrg_main_d": -0.03757331568301436,
+   "eboss_lrg_nsl": 690,
+   "eboss_lrg_altside_d": 0.05449263957732087
+  },
+  "desi_lrg": {
+   "evaluable": false,
+   "cov": 0.0
+  },
+  "desi_elg": {
+   "evaluable": false,
+   "cov": 0.0
+  },
+  "eboss_lrg": {
+   "evaluable": true,
+   "cov": 0.9285714285714286,
+   "main": {
+    "obs": -0.03757331568301436,
+    "null_mean": 0.029524914007705967,
+    "null_sd": 0.12515082772261052,
+    "z": -0.5361389206265549,
+    "n_null": 449,
+    "UB95": 0.1329306872339513,
+    "max_null": 0.5145797650953106
+   },
+   "altside": {
+    "obs": 0.05449263957732087,
+    "null_mean": 0.009573063789060766,
+    "null_sd": 0.12087352352251413,
+    "z": 0.3716246079307293,
+    "n_null": 449,
+    "UB95": 0.2266334209367442,
+    "max_null": 0.3776233501565538
+   },
+   "area_deg2": 59.9199244,
+   "M_mean": 1.8244629102759263e+18,
+   "UB95_delta_m": 0.05779595097128318,
+   "M_excess_UB95": 1.0544656891123205e+17,
+   "claimed_pred_delta": 0.7563869850285381,
+   "exclusion_factor": 5.690085568408558
+  }
+ }
+}

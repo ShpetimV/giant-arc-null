@@ -1,0 +1,30 @@
+SZ_cluster desi_lrg {'delta': 0.214, 'null_mean': 0.005, 'null_sd': 0.175, 'z': 1.194, 'n_null': 3780}
+SZ_cluster eboss_lrg {'delta': 0.089, 'null_mean': 0.007, 'null_sd': 0.269, 'z': 0.304, 'n_null': 1458}
+arc_midpoint desi_lrg {'delta': 0.117, 'null_mean': 0.005, 'null_sd': 0.175, 'z': 0.639, 'n_null': 3780}
+arc_midpoint eboss_lrg {'delta': 0.355, 'null_mean': 0.007, 'null_sd': 0.269, 'z': 1.293, 'n_null': 1458}
+shift grid evaluable desi_lrg 18 of 25
+shift grid evaluable eboss_lrg 25 of 25
+box area desi_lrg {'box_deg2': 274.9509784, 'covered_deg2': 227.5100744}
+box area eboss_lrg {'box_deg2': 274.9509784, 'covered_deg2': 245.2488472}
+BR html 200 352727
+0 ['2402.07591v2/Rplot_abs_flat_SN_4_2_4.png'] | Figure 1: The tangent-plane distribution of Mg II absorbers in the redshift slice z=0.802±0.060z=0.802\pm 0.060. The grey contours, increasing by a factor of two, represent the density distribution of the absorbers which
+1 ['2402.07591v2/topcat_visually_identified.png'] | Figure 2: The Mg II absorbers in the visually-identified BR (blue), the inner filament (orange), and the additional absorbers inside the BR (black) from the on-sky perspective. Three of the blue points (BR) correspond to
+2 ['2402.07591v2/Rplot_probes.png'] | Figure 3: The tangent-plane distribution of probes (background quasars) in the BR FOV with the redshift condition z>0.862z>0.862 — i.e., the probes that are responsible for the Mg II absorbers arising in the BR field. Th
+3 ['2402.07591v2/FilFinder_BR_0_682.png'] | Figure 4: The FilFinder algorithm applied to the tangent-plane distribution of Mg II absorbers in the closest, non-overlapping redshift slice to the BR field — i.e., the field centred at z=0.682±0.060z=0.682\pm 0.060 and
+4 ['2402.07591v2/SDSS_control_fields.png'] | Figure 5: The SDSS DR16Q footprint. The grey points are the input quasars for the control field and the pink points correspond to the Mg II absorbers in the field of interest. The control fields are outlined by lines in 
+9 ['2402.07591v2/BR_and_SLHC_groups.png'] | Figure 8: The visually-identified BR absorbers (lilac) and the SLHC-identified absorbers belonging to the 55 candidate structures from results-2 at z=0.802±0.060z=0.802\pm 0.060 (black circles) that correspond to the vis
+12 ['2402.07591v2/BR_lower_arc_results1_with_results2.png'] | Figure 11: Mg II absorbers in the redshift slice z=0.862±0.060z=0.862\pm 0.060 belonging to the arc identified by the SLHC algorithm as one, full, candidate structure from results-1 (turquoise) and as three, overlapping 
+14 ['2402.07591v2/topcat_filfinder_identified.png'] | Figure 12: The Mg II absorbers belonging to the whole BR field, represented by light blue points, and the FilFinder-identified BR absorbers represented by dark blue points.
+16 ['2402.07591v2/FilFinder_AT_18_skel.png'] | (a) 
+17 ['2402.07591v2/FilFinder_AT_18_ST_800_skel.png'] | (b) 
+18 ['2402.07591v2/FilFinder_AT_18_ST_1000_skel.png'] | (c) 
+19 ['2402.07591v2/FilFinder_AT_18_ST_2000_skel.png'] | (d) 
+20 ['2402.07591v2/BR_field_quasars.png'] | Figure 14: The tangent-plane distribution of quasars in the redshift slice z=0.802±0.060z=0.802\pm 0.060. The blue contours, increasing by a factor of two, represent the density distribution of the field quasars which ha
+21 ['2402.07591v2/QSO_AT_18_skel.png'] | (a) 
+22 ['2402.07591v2/QSO_AT_18_ST_1000_skel.png'] | (b) 
+23 ['2402.07591v2/QSO_AT_18_ST_2000_skel.png'] | (c) 
+24 ['2402.07591v2/QSO_AT_18_ST_4000_skel.png'] | (d) 
+25 ['2402.07591v2/BR_mgii_qso.png'] | Figure 16: The tangent-plane distribution of Mg II absorbers in the redshift slice z=0.802±0.060z=0.802\pm 0.060 superimposed with the tangent-plane distribution of quasar positions in the same redshift slice (not to be 
+31 ['2402.07591v2/BR_mgii_desi_R_geq_22_5.png'] | (d) 
+32 ['2402.07591v2/Rplot_mgii_desicl_all.png'] | Figure 19: All of the DESI clusters with richnesses 0<R≤3000<R\leq 300, represented by the green contours. Here it can be seen that the green contours generally follow the grey contours quite well. Compare with Figures 1
+1.2 s

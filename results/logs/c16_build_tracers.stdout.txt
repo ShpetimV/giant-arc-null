@@ -1,0 +1,4 @@
+desi_lrg 1587360 counts [ps S,N][other,slice,side]: [[605624, 313924, 306339], [180928, 91526, 89019]]
+desi_elg 1300309 counts [ps S,N][other,slice,side]: [[502190, 254468, 273807], [127924, 68900, 73020]]
+eboss_lrg 89826 counts [ps S,N][other,slice,side]: [[35014, 28171, 26641], [0, 0, 0]]
+saved 1.3 s

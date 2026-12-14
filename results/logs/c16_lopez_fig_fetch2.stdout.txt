@@ -1,0 +1,14 @@
+17
+['/html/2201.06875/assets/The_GA_MgII_image.png', '/html/2201.06875/assets/qso_field_x3.png', '/html/2201.06875/assets/qso_bigger_FOV.png', '/html/2201.06875/assets/CE_MgII_GA.png', '/html/2201.06875/assets/CE_MgII_GA_zoom1.png', '/html/2201.06875/assets/CE_MgII_GA_zoom2.png', '/html/2201.06875/assets/CE_MgII_zoom2_0_682.png', '/html/2201.06875/assets/CE_MgII_zoom2_0_562.png', '/html/2201.06875/assets/CE_MgII_zoom2_0_446.png', '/html/2201.06875/assets/MgII_and_dr16_quasars_imag_20.png', '/html/2201.06875/assets/MgII_and_dr16_quasars_imag_19_5.png', '/html/2201.06875/assets/MgII_and_DESI.png', '/html/2201.06875/assets/MgII_and_DESI_rich_leq_22_5.png', '/html/2201.06875/assets/DESI_and_dr16_quasars.png', '/html/2201.06875/assets/DESI_and_dr16_quasars_rich_leq_22_5.png', '/assets/ar5iv.png', 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg==']
+data/lopez_figs/The_GA_MgII_image.png 560536
+data/lopez_figs/qso_field_x3.png 646079
+data/lopez_figs/qso_bigger_FOV.png 979355
+data/lopez_figs/CE_MgII_GA.png 762209
+data/lopez_figs/CE_MgII_GA_zoom1.png 528658
+data/lopez_figs/CE_MgII_GA_zoom2.png 317224
+data/lopez_figs/CE_MgII_zoom2_0_682.png 307036
+data/lopez_figs/CE_MgII_zoom2_0_562.png 283058
+data/lopez_figs/CE_MgII_zoom2_0_446.png 257409
+data/lopez_figs/MgII_and_dr16_quasars_imag_20.png 1362126
+data/lopez_figs/MgII_and_dr16_quasars_imag_19_5.png 995396
+data/lopez_figs/MgII_and_DESI.png 1074978

@@ -1,0 +1,13 @@
+n points BR 45  BRall 56  disc r deg 0.959
+nulls done 4.9 s
+BR desi_lrg not evaluable, cov 0.0
+BR desi_elg not evaluable, cov 0.0
+BR eboss_lrg {'evaluable': True, 'cov': 0.9111, 'area_deg2': 47.6472, 'M_mean': 1.450777735882062e+18, 'UB95_delta_m': 0.1123, 'M_excess_UB95': 1.629410095427517e+17, 'claimed_pred_delta': 0.9512, 'exclusion_factor': 3.6823}
+   main {'obs': 0.0802, 'null_mean': 0.016, 'null_sd': 0.1297, 'z': 0.4955, 'n_null': 441, 'UB95': 0.2583, 'max_null': 0.5357}
+   altside {'obs': 0.1381, 'null_mean': 0.0071, 'null_sd': 0.1303, 'z': 1.005, 'n_null': 441, 'UB95': 0.318, 'max_null': 0.3884}
+BRall desi_lrg not evaluable, cov 0.0
+BRall desi_elg not evaluable, cov 0.0
+BRall eboss_lrg {'evaluable': True, 'cov': 0.9286, 'area_deg2': 59.9199, 'M_mean': 1.8244629102759263e+18, 'UB95_delta_m': 0.0578, 'M_excess_UB95': 1.0544656891123205e+17, 'claimed_pred_delta': 0.7564, 'exclusion_factor': 5.6901}
+   main {'obs': -0.0376, 'null_mean': 0.0295, 'null_sd': 0.1252, 'z': -0.5361, 'n_null': 449, 'UB95': 0.1329, 'max_null': 0.5146}
+   altside {'obs': 0.0545, 'null_mean': 0.0096, 'null_sd': 0.1209, 'z': 0.3716, 'n_null': 449, 'UB95': 0.2266, 'max_null': 0.3776}
+done 4.9 s

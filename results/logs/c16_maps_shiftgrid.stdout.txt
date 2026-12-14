@@ -1,0 +1,18 @@
+Anand21 slice absorbers in Lopez Fig1 field: 898
+figure results/c16_fig_GA_maps.png 0.4 s
+desi_lrg {'GA_max': 0.0746, 'GA_min': -0.0696, 'null_max_mean': 0.1154, 'null_max_sd': 0.07, 'p_max': 0.6905, 'n_null': 167}
+  grid (dy rows -150..150, dx cols -150..150):
+[[ 0.029  0.01  -0.004 -0.033 -0.066]
+ [ 0.011  0.029  0.038  0.049  0.075]
+ [-0.044 -0.03  -0.035  0.005  0.033]
+ [   nan    nan -0.07  -0.03  -0.029]
+ [   nan    nan    nan    nan    nan]]
+eboss_lrg {'GA_max': 0.1437, 'GA_min': -0.1553, 'null_max_mean': 0.1747, 'null_max_sd': 0.0827, 'p_max': 0.6905, 'n_null': 41}
+  grid (dy rows -150..150, dx cols -150..150):
+[[ 0.144  0.037 -0.009 -0.059 -0.062]
+ [ 0.041  0.046 -0.009  0.017  0.024]
+ [-0.005  0.093  0.03   0.033  0.047]
+ [-0.155 -0.117 -0.048  0.03   0.128]
+ [-0.036 -0.108 -0.087 -0.011  0.024]]
+injection {'d_before': -0.03483076337598756, 'd_after_30pct': 0.26077091443897205, 'expected_after': 0.25472000761121616}
+done 11.3 s

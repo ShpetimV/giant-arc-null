@@ -1,0 +1,39 @@
+size MB 35.74656
+[(0, 'PRIMARY', None), (1, '', (159524,))]
+['CORRECTED_NABS_WITH_ALL_QSO', 'CORRECTED_NABS_WITH_QSO_SN_GR_1', 'CORRECTED_NABS_WITH_QSO_SN_GR_2', 'DEC_QSO', 'DELTA_V_MGII_2796', 'DELTA_V_MGII_2803', 'EIGENSPEC_INDEX', 'ERR_DELTA_V_MGII_2796', 'ERR_DELTA_V_MGII_2803', 'ERR_FWHM_VDISP_MGII_2796', 'ERR_FWHM_VDISP_MGII_2803', 'ERR_REST_EW_MGII_2796', 'ERR_REST_EW_MGII_2803', 'FIBER_ID', 'FWHM_VDISP_MGII_2796', 'FWHM_VDISP_MGII_2803', 'MJD', 'PARENT_QSO_ID', 'PLATE', 'RA_QSO', 'REST_EW_MGII_2796', 'REST_EW_MGII_2803', 'SNR_2796', 'SNR_2803', 'SNR_QSO_MEDIAN', 'Z_ABS', 'Z_ABS_ERR', 'Z_QSO']
+['D', 'D', 'D', 'D', 'D', 'D', 'K', 'D', 'D', 'D', 'D', 'D', 'D', 'K', 'D', 'D', 'K', 'K', 'K', 'D', 'D', 'D', 'D', 'D', 'D', 'D', 'D', 'D']
+shape: (3, 28)
+┌────────────┬───────────┬───────────┬───────────┬───┬───────────┬──────────┬───────────┬──────────┐
+│ CORRECTED_ ┆ CORRECTED ┆ CORRECTED ┆ DEC_QSO   ┆ … ┆ SNR_QSO_M ┆ Z_ABS    ┆ Z_ABS_ERR ┆ Z_QSO    │
+│ NABS_WITH_ ┆ _NABS_WIT ┆ _NABS_WIT ┆ ---       ┆   ┆ EDIAN     ┆ ---      ┆ ---       ┆ ---      │
+│ ALL_QSO    ┆ H_QSO_SN_ ┆ H_QSO_SN_ ┆ f64       ┆   ┆ ---       ┆ f64      ┆ f64       ┆ f64      │
+│ ---        ┆ GR_…      ┆ GR_…      ┆           ┆   ┆ f64       ┆          ┆           ┆          │
+│ f64        ┆ ---       ┆ ---       ┆           ┆   ┆           ┆          ┆           ┆          │
+│            ┆ f64       ┆ f64       ┆           ┆   ┆           ┆          ┆           ┆          │
+╞════════════╪═══════════╪═══════════╪═══════════╪═══╪═══════════╪══════════╪═══════════╪══════════╡
+│ 3.164659   ┆ 3.02008   ┆ 2.41767   ┆ 26.479021 ┆ … ┆ 6.282871  ┆ 1.138494 ┆ 0.000121  ┆ 2.477703 │
+│ 2.600683   ┆ 2.474403  ┆ 1.945205  ┆ 26.479021 ┆ … ┆ 6.282871  ┆ 1.333147 ┆ 0.000115  ┆ 2.477703 │
+│ 1.478896   ┆ 1.433442  ┆ 1.192751  ┆ 26.741373 ┆ … ┆ 5.013099  ┆ 0.947942 ┆ 0.000053  ┆ 2.16891  │
+└────────────┴───────────┴───────────┴───────────┴───┴───────────┴──────────┴───────────┴──────────┘
+shape: (9, 29)
+┌────────────┬───────────┬───────────┬───────────┬───┬───────────┬──────────┬───────────┬──────────┐
+│ statistic  ┆ CORRECTED ┆ CORRECTED ┆ CORRECTED ┆ … ┆ SNR_QSO_M ┆ Z_ABS    ┆ Z_ABS_ERR ┆ Z_QSO    │
+│ ---        ┆ _NABS_WIT ┆ _NABS_WIT ┆ _NABS_WIT ┆   ┆ EDIAN     ┆ ---      ┆ ---       ┆ ---      │
+│ str        ┆ H_ALL_QSO ┆ H_QSO_SN_ ┆ H_QSO_SN_ ┆   ┆ ---       ┆ f64      ┆ f64       ┆ f64      │
+│            ┆ ---       ┆ GR_…      ┆ GR_…      ┆   ┆ f64       ┆          ┆           ┆          │
+│            ┆ f64       ┆ ---       ┆ ---       ┆   ┆           ┆          ┆           ┆          │
+│            ┆           ┆ f64       ┆ f64       ┆   ┆           ┆          ┆           ┆          │
+╞════════════╪═══════════╪═══════════╪═══════════╪═══╪═══════════╪══════════╪═══════════╪══════════╡
+│ count      ┆ 159524.0  ┆ 159524.0  ┆ 159524.0  ┆ … ┆ 159524.0  ┆ 159524.0 ┆ 159524.0  ┆ 159524.0 │
+│ null_count ┆ 0.0       ┆ 0.0       ┆ 0.0       ┆ … ┆ 0.0       ┆ 0.0      ┆ 0.0       ┆ 0.0      │
+│ mean       ┆ 12.098113 ┆ 11.457566 ┆ 8.902233  ┆ … ┆ 9.419127  ┆ 1.167495 ┆ 0.000067  ┆ 1.882832 │
+│ std        ┆ 2017.8954 ┆ 1891.7531 ┆ 1435.2490 ┆ … ┆ 6.167985  ┆ 0.448498 ┆ 0.000048  ┆ 0.584488 │
+│            ┆ 63        ┆ 36        ┆ 74        ┆   ┆           ┆          ┆           ┆          │
+│ min        ┆ -1.0      ┆ -1.0      ┆ -1.0      ┆ … ┆ 0.982316  ┆ 0.0      ┆ 0.000002  ┆ 0.427617 │
+│ 25%        ┆ 1.671429  ┆ 1.603448  ┆ 1.325     ┆ … ┆ 5.19264   ┆ 0.801195 ┆ 0.000035  ┆ 1.467632 │
+│ 50%        ┆ 2.237057  ┆ 2.146342  ┆ 1.738574  ┆ … ┆ 7.864735  ┆ 1.144587 ┆ 0.000056  ┆ 1.853245 │
+│ 75%        ┆ 3.504178  ┆ 3.350711  ┆ 2.700855  ┆ … ┆ 11.71459  ┆ 1.501059 ┆ 0.000085  ┆ 2.259822 │
+│ max        ┆ 779119.68 ┆ 730013.68 ┆ 554443.68 ┆ … ┆ 89.516235 ┆ 2.277519 ┆ 0.002556  ┆ 4.666006 │
+│            ┆ 75        ┆ 75        ┆ 75        ┆   ┆           ┆          ┆           ┆          │
+└────────────┴───────────┴───────────┴───────────┴───┴───────────┴──────────┴───────────┴──────────┘
+['targetid', 'deltachi2', 'target_ra', 'target_dec', 'fa_target', 'subpriority', 'obsconditions', 'release', 'ebv', 'photsys', 'priority_init', 'cmx_target', 'desi_target', 'bgs_target', 'mws_target', 'scnd_target', 'sv1_desi_target', 'sv1_bgs_target', 'sv1_mws_target', 'sv1_scnd_target', 'sv2_desi_target', 'sv2_bgs_target', 'sv2_mws_target', 'sv2_scnd_target', 'sv3_desi_target', 'sv3_bgs_target', 'sv3_mws_target', 'sv3_scnd_target', 'tsnr2_gpbdark_b', 'tsnr2_elg_b', 'tsnr2_gpbbright_b', 'tsnr2_lya_b', 'tsnr2_bgs_b', 'tsnr2_gpbbackup_b', 'tsnr2_qso_b', 'tsnr2_lrg_b', 'tsnr2_gpbdark_r', 'tsnr2_elg_r', 'tsnr2_gpbbright_r', 'tsnr2_lya_r', 'tsnr2_bgs_r', 'tsnr2_gpbbackup_r', 'tsnr2_qso_r', 'tsnr2_lrg_r', 'tsnr2_gpbdark_z', 'tsnr2_elg_z', 'tsnr2_gpbbright_z', 'tsnr2_lya_z', 'tsnr2_bgs_z', 'tsnr2_gpbbackup_z', 'tsnr2_qso_z', 'tsnr2_lrg_z', 'tsnr2_gpbdark', 'tsnr2_elg', 'tsnr2_gpbbright', 'tsnr2_lya', 'tsnr2_bgs', 'tsnr2_gpbbackup', 'tsnr2_qso', 'tsnr2_lrg', 'zcat_nspec', 'zcat_primary']
